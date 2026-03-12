@@ -1,3 +1,21 @@
+#  Smart Crop Advisory System
+
+A web-based agricultural advisory application that helps farmers choose **sustainable weed management strategies** based on:
+
+- Crop type
+- Weed category
+- Region
+- Weather conditions
+
+The system integrates **real-time weather data** with an advisory engine to recommend **eco-friendly farming practices**.
+## 🌟 Key Features
+
+- Crop-specific weed management advisory  
+- Weather-aware recommendations based on regional conditions  
+- Sustainable non-chemical weed control guidance  
+- Chemical control references when necessary  
+- Responsive and farmer-friendly user interface  
+- Integrated weather data for informed decision making
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
