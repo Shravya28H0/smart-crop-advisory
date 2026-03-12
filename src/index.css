@@ -1,0 +1,163 @@
+:root {
+  --green-dark: #1b5e20;
+  --green-main: #2e7d32;
+  --green-light: #a5d6a7;
+  --bg-main: #f1f8e9;
+  --text-main: #263238;
+  --warning: #f9a825;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  background: linear-gradient(180deg, #e8f5e9, #f1f8e9);
+  color: var(--text-main);
+}
+
+/* ---------- Layout ---------- */
+
+.app-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* ---------- Header ---------- */
+
+.header {
+  text-align: center;
+  padding: 30px 20px;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  color: var(--green-dark);
+  font-size: 34px;
+  margin-bottom: 6px;
+}
+
+.header p {
+  font-size: 15px;
+  color: #4f5b62;
+}
+
+/* ---------- Cards ---------- */
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 25px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* ---------- Form ---------- */
+
+select {
+  width: 100%;
+  padding: 14px;
+  margin-top: 14px;
+  border-radius: 10px;
+  border: 1px solid var(--green-light);
+  font-size: 15px;
+  background: #f9fff9;
+}
+
+select:focus {
+  outline: none;
+  border-color: var(--green-main);
+}
+
+/* ---------- Button ---------- */
+
+button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  background: linear-gradient(90deg, #2e7d32, #43a047);
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(46, 125, 50, 0.3);
+}
+
+/* ---------- Result Sections ---------- */
+
+.result-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.result-title {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+/* Non-chemical */
+.success {
+  border-left: 6px solid var(--green-main);
+}
+
+/* Chemical */
+.warning {
+  border-left: 6px solid var(--warning);
+}
+
+ul {
+  padding-left: 18px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+/* ---------- Disclaimer ---------- */
+
+.disclaimer {
+  text-align: center;
+  font-size: 13px;
+  margin-top: 20px;
+  color: #616161;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 700px) {
+  .result-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .header h1 {
+    font-size: 28px;
+  }
+}
+.result-container{
+  margin-top:40px;
+}
+
+.weather-card{
+  background:white;
+  padding:20px;
+  border-radius:12px;
+  margin-bottom:20px;
+}
+
+.card{
+  background:white;
+  padding:20px;
+  border-radius:12px;
+  margin-top:20px;
+}
